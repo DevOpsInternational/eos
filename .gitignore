@@ -71,3 +71,5 @@ build/*
 build-debug/*
 
 tn_data_*
+config.bat
+node_modules
